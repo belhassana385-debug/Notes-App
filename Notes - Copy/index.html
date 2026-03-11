@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Notes App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#595e4e">
+</head>
+<body class="body">
+    <div class="container">
+        <h1>Notes</h1>
+        <input type="text" id="notetype" placeholder="Enter your note..." maxlength="200">
+        <div id="charCount">0/200 characters</div>
+        <div class="buttons">
+            <button id="AddNotes">Add Note</button>
+            <button id="deleteAllNotes">Delete All</button>
+        </div>
+        <div id="Notes" class="Notes">
+            <p>You haven't added any notes yet.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

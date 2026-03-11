@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    min-height: 500px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 2px 2px 10px grey;
+    border-radius: 15px;
+}
+
+h1 {
+    margin-bottom: 15px;
+}
+
+#notetype {
+    margin: 20px auto;
+    display: block;
+    width: 90%;
+    height: 40px;
+    border-radius: 15px;
+    border: 2px solid grey;
+    padding: 10px;
+    font-size: 18px;
+    background-color: #b4b4b4;
+    color: #3b2727;
+    cursor: text;
+}
+
+#charCount {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #323232;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #595e4e;
+    width: 120px;
+    height: 50px;
+    border-radius: 10px;
+    border: 2px solid grey;
+    cursor: pointer;
+    font-size: 18px;
+    color: #fff;
+    box-shadow: 2px 2px 5px grey;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.Notes {
+    width: 90%;
+    min-height: 200px;
+    margin: 0 auto;
+    border-radius: 15px;
+    border: 2px solid grey;
+    padding: 10px;
+    background-color: #b4b4b4;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-wrap: break-word;
+}
+
+.Notes p {
+    color: #757575;
+    text-align: left;
+}
+
+.note {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    background-color: aliceblue;
+    border-radius: 8px;
+    box-shadow: 1px 1px 5px grey;
+}
+
+.note span {
+    word-break: break-word;
+    white-space: pre-wrap;
+    flex: 1;
+}
+
+.deleteNote {
+    background-color: #ff4d4d;
+    border: none;
+    border-radius: 50%;
+    color: #e72d2d;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.note:hover {
+    transform: scale(1.02);
+    transition: 0.1s;
+}
+
+.deleteNote:hover {
+    background-color: #e60000;
+    transition: 0.1s;
+}

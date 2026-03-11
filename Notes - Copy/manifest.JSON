@@ -1,0 +1,20 @@
+{
+  "name": "My Notes App",
+  "short_name": "Notes",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#595e4e",
+  "icons": [
+    {
+      "src": "notes-icon-logo-vector-design-template_827767-4987-192.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "notes-icon-logo-vector-design-template_827767-4987-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
